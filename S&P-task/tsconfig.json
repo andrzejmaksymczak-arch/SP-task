@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "typeRoots": ["cypress.d.ts"],
+    "target": "es5",
+    "lib": ["dom", "es5"],
+    "types": ["node", "cypress"],
+    "strict": true,
+    "skipLibCheck": true,
+    "baseUrl": "./"
+  },
+  "exclude": ["node_modules", "cypress.config.ts"],
+  "include": ["**/*.ts"]
+}
